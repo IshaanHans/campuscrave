@@ -1,70 +1,104 @@
-# Getting Started with Create React App
+# 🍔 CampusCrave
 
-This project was bootstrapped with [Create React App](https://github.com/facebook/create-react-app).
+> *Skip the line. Satisfy your cravings.*
 
-## Available Scripts
+A fully interactive food delivery app prototype built exclusively for **La Trobe University (Bundoora)** students — by students, for students.
 
-In the project directory, you can run:
+---
 
-### `npm start`
+## 📱 What is CampusCrave?
 
-Runs the app in the development mode.\
-Open [http://localhost:3000](http://localhost:3000) to view it in your browser.
+CampusCrave is a hyper-local, on-campus food delivery platform that connects La Trobe students with real Agora restaurants through a network of student couriers. Instead of waiting 15–30 minutes in queues between classes, students can order food directly to their location — whether that's the Borchardt Library, Glenn College, UniLodge, or anywhere else on campus.
 
-The page will reload when you make changes.\
-You may also see any lint errors in the console.
+What makes CampusCrave unique is its **student-powered delivery model**. Couriers are fellow students who earn income between classes by syncing their university timetable with the app, accepting deliveries only during free periods. A points-based rewards system lets couriers accumulate points redeemable for free food vouchers or cash.
 
-### `npm test`
+---
 
-Launches the test runner in the interactive watch mode.\
-See the section about [running tests](https://facebook.github.io/create-react-app/docs/running-tests) for more information.
+## ✨ Features
 
-### `npm run build`
+- 🏠 **Home** — Browse Agora restaurants with category filters and live deals
+- 🍴 **Explore** — Search across all restaurants and dishes with live filtering
+- 🛒 **Cart & Checkout** — Add items, choose campus delivery location, place orders
+- 📦 **Order Tracking** — Live step-by-step order status with rider details
+- 👤 **Profile** — Full account management with working sub-pages:
+  - 🔔 Notification toggles
+  - 💳 Payment methods
+  - 📍 Saved locations
+  - ⭐ Loyalty points & rewards
+  - 🎓 Student ID card
+  - 💬 Help & support
+  - ⚠️ Report an issue
+- 🚲 **Rider Mode** — Toggle availability to earn income between classes
 
-Builds the app for production to the `build` folder.\
-It correctly bundles React in production mode and optimizes the build for the best performance.
+---
 
-The build is minified and the filenames include the hashes.\
-Your app is ready to be deployed!
+## 🏪 Restaurants
 
-See the section about [deployment](https://facebook.github.io/create-react-app/docs/deployment) for more information.
+All restaurants are real vendors from the La Trobe University Agora:
 
-### `npm run eject`
+| Restaurant | Cuisine |
+|---|---|
+| Grain Express | Chinese · Rice · Noodles |
+| Charlie's Kebabs | Kebabs · HSP · Wraps |
+| Subway | Subs · Salads · Wraps |
+| Café Spice | Indian · Curries · Rice |
+| Sharetea | Bubble Tea · Taiwanese |
+| Grafali's Coffee | Coffee · Café · Pastries |
+| IGA | Groceries · Snacks · Drinks |
 
-**Note: this is a one-way operation. Once you `eject`, you can't go back!**
+---
 
-If you aren't satisfied with the build tool and configuration choices, you can `eject` at any time. This command will remove the single build dependency from your project.
+## 🛠️ Tech Stack
 
-Instead, it will copy all the configuration files and the transitive dependencies (webpack, Babel, ESLint, etc) right into your project so you have full control over them. All of the commands except `eject` will still work, but they will point to the copied scripts so you can tweak them. At this point you're on your own.
+- **React** — Frontend UI
+- **JavaScript (JSX)** — Component logic and state management
+- **CSS-in-JS** — Inline styles with CSS variables
+- **Google Fonts** — Playfair Display + Inter typography
 
-You don't have to ever use `eject`. The curated feature set is suitable for small and middle deployments, and you shouldn't feel obligated to use this feature. However we understand that this tool wouldn't be useful if you couldn't customize it when you are ready for it.
+---
 
-## Learn More
+## 🚀 Running Locally
 
-You can learn more in the [Create React App documentation](https://facebook.github.io/create-react-app/docs/getting-started).
+```bash
+# Clone the repo
+git clone https://github.com/IshaanHans/campuscrave.git
+cd campuscrave
 
-To learn React, check out the [React documentation](https://reactjs.org/).
+# Install dependencies
+npm install
 
-### Code Splitting
+# Start the development server
+npm start
+```
 
-This section has moved here: [https://facebook.github.io/create-react-app/docs/code-splitting](https://facebook.github.io/create-react-app/docs/code-splitting)
+Opens at `http://localhost:3000`
 
-### Analyzing the Bundle Size
+---
 
-This section has moved here: [https://facebook.github.io/create-react-app/docs/analyzing-the-bundle-size](https://facebook.github.io/create-react-app/docs/analyzing-the-bundle-size)
+## 🌐 Live Demo
 
-### Making a Progressive Web App
+👉 [2lkcmt.csb.app](https://2lkcmt.csb.app)
 
-This section has moved here: [https://facebook.github.io/create-react-app/docs/making-a-progressive-web-app](https://facebook.github.io/create-react-app/docs/making-a-progressive-web-app)
+> Best experienced on mobile or with browser dev tools set to mobile view.
 
-### Advanced Configuration
+---
 
-This section has moved here: [https://facebook.github.io/create-react-app/docs/advanced-configuration](https://facebook.github.io/create-react-app/docs/advanced-configuration)
+## 👥 Team — 4Braincells
 
-### Deployment
+| Name | Student ID | Role |
+|---|---|---|
+| Ishaan Hans | 21752626 | Project Lead & App/Web Developer |
+| Jasmine Gill | 22225633 | Marketer |
+| Yashasvee Desai | 22113644 | Co-Founder |
+| Jandrei Vergera | 22407920 | Co-Founder |
 
-This section has moved here: [https://facebook.github.io/create-react-app/docs/deployment](https://facebook.github.io/create-react-app/docs/deployment)
+---
 
-### `npm run build` fails to minify
+## 📚 Academic Context
 
-This section has moved here: [https://facebook.github.io/create-react-app/docs/troubleshooting#npm-run-build-fails-to-minify](https://facebook.github.io/create-react-app/docs/troubleshooting#npm-run-build-fails-to-minify)
+Built as part of **CSE3PPE** at La Trobe University, Bundoora.  
+This is a UI prototype — not a production application.
+
+---
+
+*Campus Crave · La Trobe University Bundoora · 2026*
