@@ -85,12 +85,12 @@ Opens at `http://localhost:3000`
 
 ## 👥 Team — 4Braincells
 
-| Name | Student ID | Role |
-|---|---|---|
-| Ishaan Hans | 21752626 | Project Lead & App/Web Developer |
-| Jasmine Gill | 22225633 | Marketer |
-| Yashasvee Desai | 22113644 | Co-Founder |
-| Jandrei Vergera | 22407920 | Co-Founder |
+| Name | Role |
+|---|---|
+| Ishaan Hans | Project Lead & App/Web Developer |
+| Jasmine Gill | Marketer |
+| Yashasvee Desai | Co-Founder |
+| Jandrei Vergera | Co-Founder |
 
 ---
 
