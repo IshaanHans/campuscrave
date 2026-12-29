@@ -77,7 +77,7 @@ Opens at `http://localhost:3000`
 
 ## 🌐 Live Demo
 
-👉 [2lkcmt.csb.app](https://2lkcmt.csb.app)
+👉 [ishaanhans.dev/campuscrave](https://ishaanhans.dev/campuscrave/)
 
 > Best experienced on mobile or with browser dev tools set to mobile view.
 
